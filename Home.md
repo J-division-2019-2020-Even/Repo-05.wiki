@@ -30,6 +30,8 @@ Yard stick.
 Ranging
 _https://en.wikipedia.org/wiki/List_of_measuring_devices_
 
+![](https://images-eu.ssl-images-amazon.com/images/I/41kMPtX-YXL._AC_US240_FMwebp_QL65_.jpg)
+
 ## Working Principle
 
 A laser distance meter works by use measuring the time it takes a pulse of laser light to be reflected off a target and returned to the sender. This is known as the "time of flight" principle, and the method is known either as “time of flight” or “pulse” measurement.
