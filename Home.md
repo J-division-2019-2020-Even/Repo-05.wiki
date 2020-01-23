@@ -82,12 +82,19 @@ Reference-https://en.wikipedia.org/wiki/Radar#Distance_measurement
 ## Components
 
 ![](https://spaceplace.nasa.gov/laser/en/laser4.en.gif)
+
 **Laser Light**-A Laser Distance Meter sends a pulse of laser light to the target and measures the time for the reflection to return.
 
 ![](https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRVNdoJK9G0Z1SYJSPs3XajHwNy3N0tdmygHqi1mkajbmrAAp51LxQwyF4tNCJhf2HmyZjD99VzMEuLigpk7TkEHSi-vHscmNP4pEDAnfqpl8dw7MrySUlNAw&usqp=CAc)
+
 **DC Motor**-It helps the wheels of the device to move through which distance moved by the device.
 
+
+![](https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRL4fYxozvXpHn9x553BDm24N-aIpzgavJ1qLmw6cwyTqVYlVIGlLzfMqyKo4oVx20-9chferCx5w&usqp=CAc)
+
 **Digital Display**-Displays the measured Length/Height/Distance traveled by the Device.
+
+![](https://3.imimg.com/data3/TD/BF/MY-2345220/digital-protractor-250x250.jpg)
 
 **Digital Protractor**-Measures the inclination to find height of Object.
 
