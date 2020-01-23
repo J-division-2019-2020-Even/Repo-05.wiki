@@ -1,6 +1,7 @@
 # MEASUREMENT TOOLS
 
-## INTRODUCTION : A measuring instrument is a device for measuring a physical quantity. In the physical sciences, quality assurance, and engineering, measurement is the activity of obtaining and comparing physical quantities of real-world objects and events. Established standard objects and events are used as units, and the process of measurement gives a number relating the item under study and the referenced unit of measurement.
+## INTRODUCTION 
+ A measuring instrument is a device for measuring a physical quantity. In the physical sciences, quality assurance, and engineering, measurement is the activity of obtaining and comparing physical quantities of real-world objects and events. Established standard objects and events are used as units, and the process of measurement gives a number relating the item under study and the referenced unit of measurement.
 
 ## Types of measurement devices
 ### Contact devices
@@ -27,4 +28,40 @@ Ultrasonic thickness gauge,
 Yard stick.
 ### Non-contact devices
 Ranging
+_https://en.wikipedia.org/wiki/List_of_measuring_devices_
+
+## Working Principle
+
+A laser distance meter works by use measuring the time it takes a pulse of laser light to be reflected off a target and returned to the sender. This is known as the "time of flight" principle, and the method is known either as “time of flight” or “pulse” measurement.
+
+**Operating Principle**
+A laser distance meter emits a pulse of laser at a target. The pulse then reflects off the target and back to the sending device (in this case, a laser distance meter). This "time of flight" principle is based on the fact that laser light travels at a fairly constant speed through the Earth’s atmosphere. Inside the meter, a simple computer quickly calculates the distance to target. This method of distance calculation is capable of measuring the distance from the Earth to the moon within a few centimeters. Laser distance meters may also be referred to as “range finders” or “laser range finders.”
+
+**Calculating Distance**
+The distance between the meter and target is given by D=ct/2, where c equals the speed of light and t equals the amount of time for the round trip between meter and target. Given the high speed at which the pulse travels and its focus, this rough calculation is very accurate over distances of feet or miles.
+_https://sciencing.com/ultrasonic-sensors-work-4947693.html_
+
+## Advantages
+
+1. **__Laser measuring devices support Individuality    __**  
+Initially measuring any thing wasn't an easy operation because it needed more than person to do it. Now laser tape measure can be completed by one person. This is one of the most important features of laser measuring devices.       
+2. **Easy to carry**
+The latest models of laser tape measure are designed to be easy to carry and in this way they can be used to measure distances on multiple locations in the same day Frequently used in the construction industry, laser tape measure has become a mandatory requirement, in order to make sure that a project is under the normal standard of the law since certain distances have to be maintained between buildings. 
+3. **Energy saving**  
+moreover there are a great advantage  for laser tape measure .  it needs a battery for operation and it does not require a lot of energy for use. Thus, each battery can last you for a very long time. This is beneficial for someone who is looking for a laser tape measure that is durable and cost effective .and thus save energy.
+4. **Ability to operate in continuous laser mode**
+it is necessary for laser tape measure to operate in continuous laser mode so that  number of keystrokes can be minimized so as to focus more on taking measurements instead of fidgeting with the panel . With all those great advantages for laser tape measure,  you can easily master measuring distance of two separate objects .
+5. **Magnification**
+when you are searching for laser tape measure features you firstly should  check whether the device has any magnification feature offered and what are the ranges available . without doubt this is depends on your needs, requirements and preference . as there are many uses for laser tape measure.  the range that you can find would be between 4x to 8x in magnification . for example: golf player Typically needs The laser device with 8x magnification, the hunter needs The laser device with 4x magnification. so you can buy according to your needs . thus laser tape measure should have magnification feature .
+_http://lasertape-measure.blogspot.com/2013/05/basic-advantages-for-laser-tape-measure.html_
+
+## Conclusion
+A good old tape measure may be simple and reliable, but it is limited. You’ll need to find someone to hold the other end
+and you’ll need to raise hot-work permits, make risk assessments and method statements. A Laser Distance Meter is
+accurate and quick and requires only one person and one hand. It’s easy to use and versatile.
+Laser Distance Meters have on-board processing enabling the device to triangulate and calculate – it knows Pythagoras!
+You can measure distances at a distance, add, subtract and calculate areas and volumes. An Ultrasonic Meter has many
+of the same features as a laser-based meter but is less accurate, less versatile, and less reliable. It is a lower range
+product and a false economy.
+_https://www.transcat.com/media/pdf/cordex-laser-distance-meters.pdf_
 
