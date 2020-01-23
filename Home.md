@@ -56,13 +56,13 @@ when you are searching for laser tape measure features you firstly should  check
 _http://lasertape-measure.blogspot.com/2013/05/basic-advantages-for-laser-tape-measure.html_
 
 ## Components
-**Laser Light-**A Laser Distance Meter sends a pulse of laser light to the target and measures the time for the reflection to return.
+**Laser Light** A Laser Distance Meter sends a pulse of laser light to the target and measures the time for the reflection to return.
 
-**DC Motor-**It helps the wheels of the device to move through which distance moved by the device.
+**DC Motor** It helps the wheels of the device to move through which distance moved by the device.
 
-**Digital Display-**Displays the measured Length/Height/Distance traveled by the Device.
+**Digital Display** Displays the measured Length/Height/Distance traveled by the Device.
 
-**Digital Protractor-**Measures the inclination.
+**Digital Protractor** Measures the inclination.
 
 
 
