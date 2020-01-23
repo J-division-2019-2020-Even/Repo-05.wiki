@@ -61,6 +61,7 @@ _http://lasertape-measure.blogspot.com/2013/05/basic-advantages-for-laser-tape-m
 
 **Laser Rangefinders** are also used in several industries like construction,renovation and real estate as an alternative tape measures. To measure Large objects like Room,etc. one would need another person to hold the tape at the far wall and a clear line straight across the room to stretch the tape. With a laser measuring tool, the job can be completed by one operator with just a line of sight. Although the tape measure is typically more accurate, laser measuring tool can be calibrated  to be generally reliable when taking several measurements. Laser measuring tools typically include the ability to produce some simple calculations, such as switch between imperial and metric units. These units can be found in hardware stores and online marketplace
 
+Reference-https://en.wikipedia.org/wiki/Rangefinder
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/UltrasoundProbe2006a.jpg/330px-UltrasoundProbe2006a.jpg)
 
@@ -68,10 +69,13 @@ _http://lasertape-measure.blogspot.com/2013/05/basic-advantages-for-laser-tape-m
 
 In a similar way to radar and sonar, ultrasonic transducers are used in systems which evaluate targets by interpreting the reflected signals. For example, by measuring the time between sending a signal and receiving an echo the distance of an object can be calculated. Passive ultrasonic sensors are basically microphones that detect ultrasonic noise that is present under certain conditions.
 
+Reference-https://en.wikipedia.org/wiki/Ultrasonic_transducer
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Radar_antenna.jpg/255px-Radar_antenna.jpg)
 
 **Radar**  is a detection system that uses radio waves to determine the range, angle, or velocity of objects. It can be used to detect aircraft, ships, spacecraft, guided missiles, motor vehicles, weather formations, and terrain. A radar system consists of a transmitter producing electromagnetic waves in the radio or microwaves domain, a transmitting antenna, a receiving antenna (often the same antenna is used for transmitting and receiving) and a receiver and processor to determine properties of the object(s). Radio waves (pulsed or continuous) from the transmitter reflect off the object and return to the receiver, giving information about the object's location and speed.
+
+Reference-https://en.wikipedia.org/wiki/Radar#Distance_measurement
 
 ## Components
 **Laser Light**-A Laser Distance Meter sends a pulse of laser light to the target and measures the time for the reflection to return.
