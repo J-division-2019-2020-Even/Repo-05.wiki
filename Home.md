@@ -55,6 +55,10 @@ it is necessary for laser tape measure to operate in continuous laser mode so th
 when you are searching for laser tape measure features you firstly should  check whether the device has any magnification feature offered and what are the ranges available . without doubt this is depends on your needs, requirements and preference . as there are many uses for laser tape measure.  the range that you can find would be between 4x to 8x in magnification . for example: golf player Typically needs The laser device with 8x magnification, the hunter needs The laser device with 4x magnification. so you can buy according to your needs . thus laser tape measure should have magnification feature .
 _http://lasertape-measure.blogspot.com/2013/05/basic-advantages-for-laser-tape-measure.html_
 
+## Existing Solution
+
+
+
 ## Components
 **Laser Light**-A Laser Distance Meter sends a pulse of laser light to the target and measures the time for the reflection to return.
 
