@@ -57,7 +57,7 @@ _http://lasertape-measure.blogspot.com/2013/05/basic-advantages-for-laser-tape-m
 
 ## Existing Solution
 
-**Laser Rangefinders**-
+**Laser Rangefinders** are also used in several industries like construction,renovation and real estate as an alternative tape measures. To measure Large objects like Room,etc. one would need another person to hold the tape at the far wall and a clear line straight across the room to stretch the tape. With a laser measuring tool, the job can be completed by one operator with just a line of sight. Although the tape measure is typically more accurate, laser measuring tool can be calibrated  to be generally reliable when taking several measurements. Laser measuring tools typically include the ability to produce some simple calculations, such as switch between imperial and metric units. These units can be found in hardware stores and online marketplace
 
 ## Components
 **Laser Light**-A Laser Distance Meter sends a pulse of laser light to the target and measures the time for the reflection to return.
