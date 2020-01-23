@@ -62,6 +62,8 @@ _http://lasertape-measure.blogspot.com/2013/05/basic-advantages-for-laser-tape-m
 
 **Digital Display-**Displays the measured Length/Height/Distance traveled by the Device.
 
+**Digital Protractor-**Measures the inclination.
+
 
 
 ## Conclusion
