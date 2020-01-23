@@ -57,6 +57,7 @@ _http://lasertape-measure.blogspot.com/2013/05/basic-advantages-for-laser-tape-m
 
 ## Components
 **Laser Light-**A Laser Distance Meter sends a pulse of laser light to the target and measures the time for the reflection to return.
+
 **DC Motor-**It helps the wheels of the device to move through which distance moved by the device 
 
 
