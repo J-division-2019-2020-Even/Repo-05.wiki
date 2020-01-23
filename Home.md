@@ -69,8 +69,7 @@ _http://lasertape-measure.blogspot.com/2013/05/basic-advantages-for-laser-tape-m
 In a similar way to radar and sonar, ultrasonic transducers are used in systems which evaluate targets by interpreting the reflected signals. For example, by measuring the time between sending a signal and receiving an echo the distance of an object can be calculated. Passive ultrasonic sensors are basically microphones that detect ultrasonic noise that is present under certain conditions.
 
 
-https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Radar_antenna.jpg/255px-Radar_antenna.jpg
-
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Radar_antenna.jpg/255px-Radar_antenna.jpg)
 
 **Radar**  is a detection system that uses radio waves to determine the range, angle, or velocity of objects. It can be used to detect aircraft, ships, spacecraft, guided missiles, motor vehicles, weather formations, and terrain. A radar system consists of a transmitter producing electromagnetic waves in the radio or microwaves domain, a transmitting antenna, a receiving antenna (often the same antenna is used for transmitting and receiving) and a receiver and processor to determine properties of the object(s). Radio waves (pulsed or continuous) from the transmitter reflect off the object and return to the receiver, giving information about the object's location and speed.
 
