@@ -84,7 +84,7 @@ Reference-https://en.wikipedia.org/wiki/Radar#Distance_measurement
 
 **Digital Display**-Displays the measured Length/Height/Distance traveled by the Device.
 
-**Digital Protractor**-Measures the inclination.
+**Digital Protractor**-Measures the inclination to find height of Object.
 
 
 
