@@ -87,7 +87,7 @@ Reference-https://en.wikipedia.org/wiki/Radar#Distance_measurement
 
 ![](https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRVNdoJK9G0Z1SYJSPs3XajHwNy3N0tdmygHqi1mkajbmrAAp51LxQwyF4tNCJhf2HmyZjD99VzMEuLigpk7TkEHSi-vHscmNP4pEDAnfqpl8dw7MrySUlNAw&usqp=CAc)
 
-**DC Motor**-It helps the wheels of the device to move through which distance moved by the device.
+**DC Motor**-It helps the wheels of the device to move through which distance moved by the device.It also converts Electrical Energy to Mechanical Energy.
 
 
 ![](https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRL4fYxozvXpHn9x553BDm24N-aIpzgavJ1qLmw6cwyTqVYlVIGlLzfMqyKo4oVx20-9chferCx5w&usqp=CAc)
