@@ -80,6 +80,8 @@ Reference-https://en.wikipedia.org/wiki/Ultrasonic_transducer
 Reference-https://en.wikipedia.org/wiki/Radar#Distance_measurement
 
 ## Components
+
+![](https://spaceplace.nasa.gov/laser/en/laser4.en.gif)
 **Laser Light**-A Laser Distance Meter sends a pulse of laser light to the target and measures the time for the reflection to return.
 
 **DC Motor**-It helps the wheels of the device to move through which distance moved by the device.
