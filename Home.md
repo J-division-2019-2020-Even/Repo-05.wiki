@@ -83,11 +83,11 @@ Reference-https://en.wikipedia.org/wiki/Radar#Distance_measurement
 
 ![](https://spaceplace.nasa.gov/laser/en/laser4.en.gif)
 
-**Laser Light**-A Laser Distance Meter sends a pulse of laser light to the target and measures the time for the reflection to return.
+**Laser Light**-A Laser Distance Meter sends a pulse of laser light to the target and measures the time for the reflection to return. 
 
 ![](https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRVNdoJK9G0Z1SYJSPs3XajHwNy3N0tdmygHqi1mkajbmrAAp51LxQwyF4tNCJhf2HmyZjD99VzMEuLigpk7TkEHSi-vHscmNP4pEDAnfqpl8dw7MrySUlNAw&usqp=CAc)
 
-**DC Motor**-It helps the wheels of the device to move through which distance moved by the device.It also converts Electrical Energy to Mechanical Energy.
+**DC Motor**-It helps the wheels of the device to move through which distance moved by the device.It also converts Electrical Energy to Mechanical energy. 
 
 
 ![](https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRL4fYxozvXpHn9x553BDm24N-aIpzgavJ1qLmw6cwyTqVYlVIGlLzfMqyKo4oVx20-9chferCx5w&usqp=CAc)
