@@ -110,3 +110,6 @@ of the same features as a laser-based meter but is less accurate, less versatile
 product and a false economy.
 _https://www.transcat.com/media/pdf/cordex-laser-distance-meters.pdf_
 
+KLETECH   |STUDENT ID    |
+----------|--------------|
+COLLEGE   |SDFGHJK       |
