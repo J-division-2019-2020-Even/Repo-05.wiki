@@ -125,12 +125,12 @@ Range                                          |it should measure height upto 30
 ## Clients Objective
  ### Objectives                    
 
-Machine should be semi automatic                   
-Machine should be portable                         
-Machine should be safe                             
-Machine should be light weight                     
-Machine should be user -friendly                   
-Machine should be accurate  
+1.Machine should be semi automatic                   
+2.Machine should be portable                         
+3.Machine should be safe                             
+4.Machine should be light weight                     
+5.Machine should be user -friendly                   
+6.Machine should be accurate  
 
 ## Identify Constraints
 
