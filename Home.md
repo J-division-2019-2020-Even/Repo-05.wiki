@@ -140,4 +140,12 @@ Machine should be accurate
 5. Detect the end point(obstacle)
 
 ## CONCEPT DESIGN AND PRODUCT ARCHITECTURE
-                        
+  
+## Morphological Chart
+Functions  |  Mean 1  |  Mean 2  |  Mean 3  |  Mean 4  |
+-----------|----------|----------|----------|----------|
+
+Measuring Length|         |            |          |            |
+Measuring Angle |          |           |           |            |    
+
+                      
