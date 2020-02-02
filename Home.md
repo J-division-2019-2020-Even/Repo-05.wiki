@@ -144,8 +144,7 @@ Machine should be accurate
 ## Morphological Chart
 Functions  |  Mean 1  |  Mean 2  |  Mean 3  |  Mean 4  |
 -----------|----------|----------|----------|----------|
-
-Measuring Length|         |            |          |            |
-Measuring Angle |          |           |           |            |    
+Measuring Length |Rodometer|Laser Tape|Ultrasonic Ranging|Rodar|
+Measuring Angle |Manual|Digital Protractor|Inclinometer|Theodolite|   
 
                       
