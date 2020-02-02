@@ -144,7 +144,7 @@ Machine should be accurate
 ## Morphological Chart
 Functions  |  Mean 1  |  Mean 2  |  Mean 3  |  Mean 4  |
 -----------|----------|----------|----------|----------|
-Measuring Length |Rodometer|Laser Tape|Ultrasonic Ranging|Rodar|
+Measuring Length |![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQq0wY8Y_LLKWIs5KK8FmPFsLxXHKKRbUQ3Lxm6ae9cOn_e_k2g)Rodometer|![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcR03IBBQK1diPIeljJXcwD47OJKOcyXUk7iKFQg6AD5iMHWYHaC)Laser Tape|![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRVGdrfYdFG319mBiNG5FGjhRuTwpU8q1jAbPO4rGiSjHhKYxUz) Ultrasonic Ranger|![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQoG3luqeyu2pFVFhePbvXR-o1BJgHFF3K7MekZnU7U0ubPEJEM)Radar|
 Measuring Angle |Manual|Digital Protractor|Inclinometer|Theodolite|   
 
                       
