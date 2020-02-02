@@ -110,6 +110,9 @@ of the same features as a laser-based meter but is less accurate, less versatile
 product and a false economy.
 _https://www.transcat.com/media/pdf/cordex-laser-distance-meters.pdf_
 
-KLETECH   |STUDENT ID    |
-----------|--------------|
-COLLEGE   |SDFGHJK       |
+Observations from survey                       |Requirements                                     |
+-----------------------------------------------|-------------------------------------------------|
+Weight of the machine                           since it is a measuring tool it should be easy to 
+                                                 carry and should be light weight.
+-----------------------------------------------|-------------------------------------------------|
+cost of the machine                             machine should be built within cost of ₹4000     |
