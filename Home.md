@@ -121,11 +121,14 @@ size of the machine                            |should be small and within dimen
 Range                                          |it should measure height upto 30 meters          |
 
 ## Clients Objective
-                     Objectives                    |
----------------------------------------------------|
-Machine should be semi automatic                   |
-Machine should be portable                         |
-Machine should be safe                             |
-Machine should be light weight                     |
-Machine should be user -friendly                   |
-Machine should be accurate                         |
+ ### Objectives                    
+
+Machine should be semi automatic                   
+Machine should be portable                         
+Machine should be safe                             
+Machine should be light weight                     
+Machine should be user -friendly                   
+Machine should be accurate  
+
+## CONCEPT DESIGN AND PRODUCT ARCHITECTURE
+                        
