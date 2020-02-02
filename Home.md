@@ -110,9 +110,22 @@ of the same features as a laser-based meter but is less accurate, less versatile
 product and a false economy.
 _https://www.transcat.com/media/pdf/cordex-laser-distance-meters.pdf_
 
+## Basic survey and requirements.
+
 Observations from survey                       |Requirements                                     |
 -----------------------------------------------|-------------------------------------------------|
-Weight of the machine                           since it is a measuring tool it should be easy to 
-                                                 carry and should be light weight.
------------------------------------------------|-------------------------------------------------|
-cost of the machine                             machine should be built within cost of ₹4000     |
+Weight of the machine                          | it should be easy to carry & light weight       |
+cost of the machine                            | machine should be built within cost of ₹4000    |
+Materials to be used                           |standard & light weight materials to be used     |
+size of the machine                            |should be small and within dimension of 30*30 Cm |
+Range                                          |it should measure height upto 30 meters          |
+
+## Clients Objective
+                     Objectives                    |
+---------------------------------------------------|
+Machine should be semi automatic                   |
+Machine should be portable                         |
+Machine should be safe                             |
+Machine should be light weight                     |
+Machine should be user -friendly                   |
+Machine should be accurate                         |
