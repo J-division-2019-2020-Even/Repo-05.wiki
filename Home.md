@@ -132,9 +132,9 @@ Machine should be light weight
 Machine should be user -friendly                   
 Machine should be accurate  
 
-##Identify Constraints
+## Identify Constraints
 
-1. Machine should be less weight                             
+1.Machine should be less weight                             
 2.Machine should be able to measure the length              
 3.Machine should hold a good battery back up                
 4.Cost of the machine should be within Rs 3000              
