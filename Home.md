@@ -130,5 +130,14 @@ Machine should be light weight
 Machine should be user -friendly                   
 Machine should be accurate  
 
+
+## Establish Functions
+
+1. Measure the Height
+2. Measure the Horizontal Length
+3. Measure the Angle
+4. Display the Result
+5. Detect the end point(obstacle)
+
 ## CONCEPT DESIGN AND PRODUCT ARCHITECTURE
                         
