@@ -189,7 +189,7 @@ Cost of std. parts |     0     |    -      |  Datum    |     +     |
 Accuracy           |     +     |    ++     |  Datum    |     +     |
 plus Score(+)      |     20    |    36     |    0      |    26     |
 minus Score (-)    |     7     |    5      |    0      |     7     |
-Total              |     13    |    31     |    0      |           |
+Total              |     13    |    31     |    0      |     19    |
 
    
                       
