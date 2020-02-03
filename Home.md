@@ -197,20 +197,20 @@ Total              |     13    |    31     |    0      |     19    |
 |  Concepts  |  Objectives  |  Score Given  |         Justification         |
 |------------|--------------|---------------|-------------------------------|
 |Concept 1   |              |               |                               |
-|            |Accuracy      |       +       |                               |
-|            |User Friendly |       -       |                               |
-|            |Portability   |       +       |                               |
-|            |Cost of Standard Parts          |       0       |                               |
+|            |Accuracy      |       +       |  The result displayed of height is accurate |
+|            |User Friendly |       -       |  It is difficult for the user to handle the instrument       |
+|            |Portability   |       +       |  The Device is portable |
+|            |Cost of Standard Parts          |       0       |    It costs around Rs.2500     |
 
 
 
 |  Concepts  |  Objectives  |  Score Given  |         Justification         |
 |------------|--------------|---------------|-------------------------------|
 |Concept 2   |              |               |                               |
-|            |Accuracy      |       ++      |                               |
-|            |User Friendly |       +       |                               |
-|            |Portability   |       +       |                               |
-|            |Cost of Standard Parts|       -       |                               |
+|            |Accuracy      |       ++      |   The results displayed of angle and height are accurate       |
+|            |User Friendly |       +       |  It is user friendly as it is remote/app controlled and is easy to user  |
+|            |Portability   |       +       |   The Device is Portable  |
+|            |Cost of Standard Parts|       -       |   It costs around Rs.3000-3500  |
                                |
 
 
@@ -219,7 +219,7 @@ Total              |     13    |    31     |    0      |     19    |
 |------------|--------------|---------------|-------------------------------|
 |Concept 3   |              |               |                               |
 |            |Accuracy      |     Datum     | It gives approximate values   |
-|            |User Friendly |     Datum     | It is easy to handle          |
+|            |User Friendly |     Datum     | It is easy to handle and to use  |
 |            |Portability   |     Datum     | It is portable with Spare Units|
 |            |Cost of Standard Parts|     Datum     | It costs around Rs.2700       |
 
@@ -230,9 +230,9 @@ Total              |     13    |    31     |    0      |     19    |
 |  Concepts  |  Objectives  |  Score Given  |         Justification         |
 |------------|--------------|---------------|-------------------------------|
 |Concept 4   |              |               |                               |
-|            |Accuracy      |       +       |                               |
-|            |User Friendly |       -       |                               |
-|            |Portability   |       ++      |                               |
-|            |Cost of Standard Parts         |       -       |                               |
+|            |Accuracy      |       +       |  The Device displays accurate display  |
+|            |User Friendly |       -       |  Device is not user friendly because it requires adjustments which are complicated|
+|            |Portability   |       ++      |  It is an easy portable device   |
+|            |Cost of Standard Parts         |       -       |    It's cost will be around Rs. 3500-4000  |
 
                      
