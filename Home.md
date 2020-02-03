@@ -174,10 +174,10 @@ Measuring Angle |![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQuX
  ## Weightage to Objective
 Sl. NO|  Objectives   | Weightages |
 ------|---------------|------------|
-1.    |Portability    |    7       |
-2.    |User-Friendly  |    6       |
-3.    |Safe           |    9       |
-4.    |Accurate       |    9       |
+1.    |Portability    | 7 |      
+2.    |User-Friendly  | 6 |
+3.    |Safe  | 9 |
+4.    |Accurate | 9 |
 
  ## Pugh Chart
 Objectives         | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
