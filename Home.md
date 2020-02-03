@@ -191,5 +191,49 @@ plus Score(+)      |     20    |    36     |    0      |    26     |
 minus Score (-)    |     7     |    5      |    0      |     7     |
 Total              |     13    |    31     |    0      |     19    |
 
+
+## 2.6.3 Justification
+
+|  Concepts  |  Objectives  |  Score Given  |         Justification         |
+|------------|--------------|---------------|-------------------------------|
+|Concept 1   |              |               |                               |
+|            |Accuracy      |       +       |                               |
+|            |User Friendly |       -       |                               |
+|            |Portability   |       +       |                               |
+|            |Cost          |       0       |                               |
+|            |Standard Parts|       +       |                               |
+
+
+
+|  Concepts  |  Objectives  |  Score Given  |         Justification         |
+|------------|--------------|---------------|-------------------------------|
+|Concept 2   |              |               |                               |
+|            |Accuracy      |       ++      |                               |
+|            |User Friendly |       +       |                               |
+|            |Portability   |       +       |                               |
+|            |Cost          |       -       |                               |
+|            |Standard Parts|       +       |                               |
+
+
+
+|  Concepts  |  Objectives  |  Score Given  |         Justification         |
+|------------|--------------|---------------|-------------------------------|
+|Concept 3   |              |               |                               |
+|            |Accuracy      |     Datum     |                               |
+|            |User Friendly |     Datum     |                               |
+|            |Portability   |     Datum     |                               |
+|            |Cost          |     Datum     |                               |
+|            |Standard Parts|     Datum     |                               |
+       
    
-                      
+ 
+
+|  Concepts  |  Objectives  |  Score Given  |         Justification         |
+|------------|--------------|---------------|-------------------------------|
+|Concept 4   |              |               |                               |
+|            |Accuracy      |       +       |                               |
+|            |User Friendly |       -       |                               |
+|            |Portability   |       ++      |                               |
+|            |Cost          |       -       |                               |
+|            |Standard Parts|       +       |                               |
+                     
