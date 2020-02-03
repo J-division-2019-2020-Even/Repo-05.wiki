@@ -186,8 +186,8 @@ Portability        |     +     |    +      |  Datum    |           |
 User-Friendly      |     -     |    +      |  Datum    |           |
 Cost of std. parts |     0     |    -      |  Datum    |           |
 Accuracy           |     +     |    ++     |  Datum    |           |
-+ Score            |     20    |    36     |    0      |           |
-- Score            |     7     |    5      |    0      |           |
+plus Score         |     20    |    36     |    0      |           |
+minus Score        |     7     |    5      |    0      |           |
 Total              |     13    |    31     |    0      |           |
 
    
