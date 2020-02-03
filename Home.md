@@ -176,9 +176,9 @@ Measuring Angle |![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQuX
 ---------------|--------------------|
 Portability    | 6                  |      
 User-Friendly  | 7                  |
-Cost           | 5                  |
+Cost of standard parts          | 5                  |
 Accurate       | 9                  |
-Use of standard parts| 5                   |  
+
 
  ## Pugh Chart
 Objectives         | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
@@ -219,11 +219,11 @@ Total              |     13    |    31     |    0      |     19    |
 |  Concepts  |  Objectives  |  Score Given  |         Justification         |
 |------------|--------------|---------------|-------------------------------|
 |Concept 3   |              |               |                               |
-|            |Accuracy      |     Datum     |                               |
-|            |User Friendly |     Datum     |                               |
-|            |Portability   |     Datum     |                               |
-|            |Cost          |     Datum     |                               |
-|            |Standard Parts|     Datum     |                               |
+|            |Accuracy      |     Datum     | It gives approximate values   |
+|            |User Friendly |     Datum     | It is easy to handle          |
+|            |Portability   |     Datum     | It is portable with Spare Units|
+|            |Cost          |     Datum     | It costs around Rs.2700       |
+|            |Standard Parts|     Datum     |  |
        
    
  
