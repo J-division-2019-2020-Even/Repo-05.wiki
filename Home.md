@@ -172,12 +172,12 @@ Measuring Angle |![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQuX
 
 ## Concept Selection
  ## Weightage to Objective
-Sl. NO|  Objectives   | Weightages |
-|-----|---------------|--------------------|
-1.    |Portability    | 7 |      
-2.    |User-Friendly  | 6 |
-3.    |Safe  | 9 |
-4.    |Accurate | 9 |
+  Objectives   | Weightages         |
+---------------|--------------------|
+Portability    | 7                  |      
+User-Friendly  | 6                  |
+Safe           | 9                  |
+Accurate       | 9                  |
 
  ## Pugh Chart
 Objectives         | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
@@ -186,8 +186,9 @@ Portability        |     +     |    +      |  Datum    |           |
 User-Friendly      |     -     |    +      |  Datum    |           |
 Cost of std. parts |     0     |    -      |  Datum    |           |
 Accuracy           |     +     |    ++     |  Datum    |           |
-+ Score            |     2     |    4      |    0      |           |
-- Score            |     1     |    1      |    0      |           |
-Total              |     1     |    3      |    0      |           |
++ Score            |     20    |    36     |    0      |           |
+- Score            |     7     |    5      |    0      |           |
+Total              |     13    |    31     |    0      |           |
+
    
                       
