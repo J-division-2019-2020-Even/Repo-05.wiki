@@ -152,6 +152,14 @@ Range                                          |it should measure height upto 30
 5. Detect the end point(obstacle)
 
 ## CONCEPT DESIGN AND PRODUCT ARCHITECTURE
+### Establish functions 
+1)to measure height
+2)to measure angle digitally 
+3)wireless transfer of data
+4)battery power backup
+5) display results
+6) display in different units 
+
   
 ## Morphological Chart
 Functions  |  Mean 1  |  Mean 2  |  Mean 3  |  Mean 4  |
