@@ -200,8 +200,7 @@ Total              |     13    |    31     |    0      |     19    |
 |            |Accuracy      |       +       |                               |
 |            |User Friendly |       -       |                               |
 |            |Portability   |       +       |                               |
-|            |Cost          |       0       |                               |
-|            |Standard Parts|       +       |                               |
+|            |Cost of Standard Parts          |       0       |                               |
 
 
 
@@ -211,8 +210,8 @@ Total              |     13    |    31     |    0      |     19    |
 |            |Accuracy      |       ++      |                               |
 |            |User Friendly |       +       |                               |
 |            |Portability   |       +       |                               |
-|            |Cost          |       -       |                               |
-|            |Standard Parts|       +       |                               |
+|            |Cost of Standard Parts|       -       |                               |
+                               |
 
 
 
@@ -222,8 +221,8 @@ Total              |     13    |    31     |    0      |     19    |
 |            |Accuracy      |     Datum     | It gives approximate values   |
 |            |User Friendly |     Datum     | It is easy to handle          |
 |            |Portability   |     Datum     | It is portable with Spare Units|
-|            |Cost          |     Datum     | It costs around Rs.2700       |
-|            |Standard Parts|     Datum     |  |
+|            |Cost of Standard Parts|     Datum     | It costs around Rs.2700       |
+
        
    
  
@@ -234,6 +233,6 @@ Total              |     13    |    31     |    0      |     19    |
 |            |Accuracy      |       +       |                               |
 |            |User Friendly |       -       |                               |
 |            |Portability   |       ++      |                               |
-|            |Cost          |       -       |                               |
-|            |Standard Parts|       +       |                               |
+|            |Cost of Standard Parts         |       -       |                               |
+
                      
