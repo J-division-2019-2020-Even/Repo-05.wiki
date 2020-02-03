@@ -117,7 +117,7 @@ _https://www.transcat.com/media/pdf/cordex-laser-distance-meters.pdf_
 Observations from survey                       |Requirements                                     |
 -----------------------------------------------|-------------------------------------------------|
 Weight of the machine                          | it should be easy to carry & light weight       |
-cost of the machine                            | machine should be built within cost of ₹4000    |
+cost of the machine                            | machine should be built within cost of ₹3000    |
 Materials to be used                           |standard & light weight materials to be used     |
 size of the machine                            |should be small and within dimension of 30*30 Cm |
 Range                                          |it should measure height upto 30 meters          |
@@ -167,7 +167,27 @@ Functions  |  Mean 1  |  Mean 2  |  Mean 3  |  Mean 4  |
 Measuring Length |![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQq0wY8Y_LLKWIs5KK8FmPFsLxXHKKRbUQ3Lxm6ae9cOn_e_k2g)Rodometer|![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcR03IBBQK1diPIeljJXcwD47OJKOcyXUk7iKFQg6AD5iMHWYHaC)Laser Tape|![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRVGdrfYdFG319mBiNG5FGjhRuTwpU8q1jAbPO4rGiSjHhKYxUz) Ultrasonic Ranger|![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQoG3luqeyu2pFVFhePbvXR-o1BJgHFF3K7MekZnU7U0ubPEJEM)Radar|
 Measuring Angle |![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQuXPSDPz8pP9BX-vzIsJ-xC-1YMm6a6Cz6iIjT6c5DLPdHRoKH)Manual|![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSrf8mMxAQO0AExEg4AnqZS8_2_5po2OT51Ta0JfRuXjyIn6-q9)Digital Protractor|![](http://t0.gstatic.com/images?q=tbn%3AANd9GcQJ4ktvUFpgd8J4vgl0EUTnb4S8opOU-Fs3WjRRyo4De85rR_lyTkr4UwpfxGLDwz0zMsrXJUo&usqp=CAc)Inclinometer|![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQsUCgkfqOm1EHHcM6oo2XvKavj-i_W_SNnav9SR2AahyqZ853E)Theodolite| 
 
+## Function Tree
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/Function%20tree.png)
 
+## Concept Selection
+ ## Weightage to Objective
+Sl. NO|  Objectives   | Weightages |
+------|---------------|------------|
+1.    |Portability    |    7       |
+2.    |User-Friendly  |    6       |
+3.    |Safe           |    9       |
+4.    |Accurate       |    9       |
+
+ ## Pugh Chart
+Objectives         | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
+-------------------|-----------|-----------|-----------|-----------|
+Portability        |     +     |    +      |  Datum    |           | 
+User-Friendly      |     -     |    +      |  Datum    |           |
+Cost of std. parts |     0     |    -      |  Datum    |           |
+Accuracy           |     +     |    ++     |  Datum    |           |
++ Score            |     2     |    4      |    0      |           |
+- Score            |     1     |    1      |    0      |           |
+Total              |     1     |    3      |    0      |           |
    
-
                       
