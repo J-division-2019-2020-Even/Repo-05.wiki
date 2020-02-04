@@ -171,7 +171,7 @@ Measuring Angle |![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQuX
 
 
 ## Function Tree
-![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/Function%20tree.png)
+
 
 
 ## Concept Selection
