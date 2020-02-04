@@ -112,6 +112,22 @@ _https://www.transcat.com/media/pdf/cordex-laser-distance-meters.pdf_
 
 # Problem Definition
 
+## Question and answers
+
+Questions|Answers|Objective/Function/Constrain|
+|--------|-------|----------------------------|
+1.Should the machine be portable?|The machine should be portable.|Objective|
+2.What mst be the dimension of the instrument?|30X30cm|Constraint|
+3.Should machine be wired or wireless?|Wireless|constraint|
+4.what are the features expected?|digital display,light weight,should be remote/app controlled,small size|function|
+5.what must be the maximum height to be calculated?|15m|Objective|
+6.In what units must the parameters be displayed?|dist&height->m,angle->degree|constraint|
+7.Result should be appropriate/accurate?|accurate|Objective|
+8.which type of materials to be used?|standard&light weight|constraint|
+9.what must be the cost of the machine?|Rs.4000|constraint|
+10.what must be the weight of the machine?|upto 750gms|Constraint|
+11.should the machine be manual/semi-automatic?|semi-automatic|objective|
+
 ## Basic survey and requirements.
 
 Observations from survey                       |Requirements                                     |
