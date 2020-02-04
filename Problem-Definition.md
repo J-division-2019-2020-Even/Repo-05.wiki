@@ -65,6 +65,7 @@ Range                                          |it should measure height upto 30
 6) display in different units 
 
 https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/fnct_tree.docx
+2.2 Function tre
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/SAVE_20200204_173035%20(1).jpg)
   
 ## Morphological Chart
@@ -76,7 +77,7 @@ Measuring Angle |![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQuX
 |Output Format|![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQDdVgVLogR0ouylrmZ80j8UJPCd1mc7V5n-I1a-Xl5CyOn7JJC)Printout |![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSvl2W1XqRQaoUJry00ycEJnrkiZ48OIpVgBAj-kLNgv1DIpd-c)LCD Screen Display| ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRt-kPZyAjkxrppMqtZ9A_cJEUA6y03xoDhqIx32e8qaOikY24l)Speaker|            |
 
 
-## Function Tree
+
 
 
 
