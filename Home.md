@@ -176,7 +176,7 @@ Range                                          |it should measure height upto 30
 5) display results
 6) display in different units 
 
-https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/fnct_tree.docx
+
 
   
 ## Morphological Chart
@@ -190,7 +190,7 @@ Measuring Angle |![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQuX
 
 ## Function Tree
 
-
+![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/Screenshot%20(6).png](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/Screenshot%20(6).png)
 
 ## Concept Selection
 
