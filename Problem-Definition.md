@@ -50,10 +50,15 @@ Range                                          |it should measure height upto 30
 ## Establish Functions
 
 1. Measure the Height
+
 2. Measure the Horizontal Length
+
 3. Measure the Angle
+
 4. Display the Result
+
 5. Detect the end point(obstacle)
+
 
 ## CONCEPT DESIGN AND PRODUCT ARCHITECTURE
 ### Establish functions 
@@ -160,7 +165,7 @@ Total              |     13    |    31     |    0      |     19    |
 |            |Portability   |       ++      |  It is an easy portable device   |
 |            |Cost of Standard Parts         |       -       |    It's cost will be around Rs. 3500-4000  |
 
-selected concept:
+## selected concept:
 ![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/WhatsApp%20Image%202020-02-02%20at%2021.26.16.jpeg](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/WhatsApp%20Image%202020-02-02%20at%2021.26.16.jpeg)
 
                      
