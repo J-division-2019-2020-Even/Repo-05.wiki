@@ -175,6 +175,10 @@ Measuring Angle |![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQuX
 
 ![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/WhatsApp%20Image%202020-02-04%20at%2008.50.03.jpeg](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/WhatsApp%20Image%202020-02-04%20at%2008.50.03.jpeg)
 
+
+![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/WhatsApp%20Image%202020-02-04%20at%2008.50.03%20(1).jpeg](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/WhatsApp%20Image%202020-02-04%20at%2008.50.03%20(1).jpeg)
+
+
  ## Weightage to Objective
   Objectives   | Weightages         |
 ---------------|--------------------|
