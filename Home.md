@@ -184,12 +184,12 @@ Measuring Angle |![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQuX
 
 
  ## Weightage to Objective
-  Objectives   | Weightages         |
----------------|--------------------|
-Portability    | 6                  |      
-User-Friendly  | 7                  |
-Cost of standard parts          | 5                  |
-Accurate       | 9                  |
+  Objectives           | Weightages         |
+-----------------------|--------------------|
+Portability            | 6                  |      
+User-Friendly          | 7                  |
+Cost of standard parts | 5                  |
+Accurate               | 9                  |
 
 
  ## Pugh Chart
