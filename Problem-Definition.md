@@ -106,20 +106,22 @@ Measuring Angle |![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQuX
 -----------------------|--------------------|
 Portability            | 6                  |      
 User-Friendly          | 7                  |
-Cost of standard parts | 5                  |
+Cost                   | 5                  |
+Use of std. parts      | 5                  |
 Accurate               | 9                  |
 
 
  ## Pugh Chart
 Objectives         | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
 -------------------|-----------|-----------|-----------|-----------|
-Portability        |     +     |    +      |  Datum    |    ++     | 
+Portability        |     +     |    +      |  Datum    |     ++    | 
 User-Friendly      |     -     |    +      |  Datum    |     -     |
-Cost of std. parts |     0     |    -      |  Datum    |     +     |
+Cost               |     0     |    -      |  Datum    |     -     |
 Accuracy           |     +     |    ++     |  Datum    |     +     |
-plus Score(+)      |     20    |    36     |    0      |    26     |
-minus Score (-)    |     7     |    5      |    0      |     7     |
-Total              |     13    |    31     |    0      |     19    |
+Use of std.parts   |     +     |    +      |  Datum    |     +     |
+plus Score(+)      |     20    |    36     |    0      |     28    |
+minus Score (-)    |     7     |    5      |    0      |     17    |
+Total              |     13    |    31     |    0      |     17    |
 
 
 ## 2.6.3 Justification
