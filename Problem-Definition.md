@@ -65,7 +65,7 @@ Range                                          |it should measure height upto 30
 6) display in different units 
 
 https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/fnct_tree.docx
-
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/SAVE_20200204_173035%20(1).jpg)
   
 ## Morphological Chart
 Functions  |  Mean 1  |  Mean 2  |  Mean 3  |  Mean 4  |
