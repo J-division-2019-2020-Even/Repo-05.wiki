@@ -37,15 +37,15 @@ Range                                          |it should measure height upto 30
 4.Machine should be light weight                     
 5.Machine should be user -friendly                   
 6.Machine should be accurate  
+7.Machine should be equiped with standard parts.
 
 ## Identify Constraints
 
-1.Machine should be less weight                             
-2.Machine should be able to measure the length              
-3.Machine should hold a good battery back up                
+1.Machine should be  weigh within half to one kg                                           
+3.Machine should hold a good battery back up to run upto 3 hours               
 4.Cost of the machine should be within Rs 3000              
-5.Size of the machine should be small                       
-6.Machine should be able to measure the angle               
+5.Size of the machine should be small (30*30 cm)                      
+6.Machine should be able to measure the angle in degrees               
 7.Buttons should be there to access in different units      
 8.Wireless connectivity                                     
 
@@ -64,12 +64,12 @@ Range                                          |it should measure height upto 30
 
 ## CONCEPT DESIGN AND PRODUCT ARCHITECTURE
 ### Establish functions 
-1)to measure height
-2)to measure angle digitally 
-3)wireless transfer of data
-4)battery power backup
-5) display results
-6) display in different 
+1. to measure height
+2. to measure angle digitally 
+3. wireless transfer of data
+4. battery power backup
+5. display results
+6. display in different 
 
 2.2 Function tree
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/SAVE_20200204_173035%20(1).jpg)
