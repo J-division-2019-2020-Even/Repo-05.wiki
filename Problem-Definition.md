@@ -38,6 +38,7 @@ Range                                          |it should measure height upto 30
 5.Machine should be user -friendly                   
 6.Machine should be accurate  
 7.Machine should be equiped with standard parts.
+
 -### Problem definition version 1.1:
 Design a semi-automatic height measuring device using standard parts,it should able to give accurate results,and also it should be portable,light weight as well as user friendly. 
 
