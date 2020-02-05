@@ -91,6 +91,8 @@ Measuring Angle |![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQuX
 
 ![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200204-WA0006.jpeg](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200204-WA0006.jpeg)
 
+![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200205-WA0000.jpeg](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200205-WA0000.jpeg)
+
 ![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/WhatsApp%20Image%202020-02-02%20at%2021.26.16.jpeg](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/WhatsApp%20Image%202020-02-02%20at%2021.26.16.jpeg)
 
 ![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/WhatsApp%20Image%202020-02-04%20at%2008.50.02.jpeg](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/WhatsApp%20Image%202020-02-04%20at%2008.50.02.jpeg)
