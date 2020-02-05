@@ -52,7 +52,13 @@ Design a semi-automatic height measuring device using standard parts,it should a
 5.Size of the machine should be small (30*30 cm)                      
 6.Machine should be able to measure the angle in degrees               
 7.Buttons should be there to access in different units      
-8.Wireless connectivity                                     
+8.Wireless connectivity 
+
+### Problem definition version 1.2:
+
+Design a semi-automatic height measuring device using standard parts,it should able to give accurate results,and also it should be portable,light weight as well as user friendly. It should not exceed weight more than 1kg and also size(30X30cm).It should also measure angle in degrees and should get access through different units.The cost to establish machine should not exceed Rs.3000 and should able to run 3 hours continuously.
+
+                                    
 
 ## Establish Functions
 
