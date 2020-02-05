@@ -135,8 +135,8 @@ Total              |     13    |    31     |    0      |     17    |
 |            |Accuracy      |       +       |  The result displayed of height is accurate |
 |            |User Friendly |       -       |  It is difficult for the user to handle the instrument       |
 |            |Portability   |       +       |  The Device is portable |
-|            |Cost of Standard Parts          |       0       |    It costs around Rs.2500     |
-
+|            |Cost         |       0       |    It costs around Rs.2500     |
+|            |use of standard parts |  +   | use of reference scale,motors etc  |
 
 
 |  Concepts  |  Objectives  |  Score Given  |         Justification         |
@@ -145,8 +145,8 @@ Total              |     13    |    31     |    0      |     17    |
 |            |Accuracy      |       ++      |   The results displayed of angle and height are accurate       |
 |            |User Friendly |       +       |  It is user friendly as it is remote/app controlled and is easy to user  |
 |            |Portability   |       +       |   The Device is Portable  |
-|            |Cost of Standard Parts|       -       |   It costs around Rs.3000-3500  |
-                               |
+|            |Cost |       -       |   It costs around Rs.3000-3500  |
+|            |use of standard parts |  +   | use of motors,screws,plates |                               
 
 
 
@@ -156,8 +156,8 @@ Total              |     13    |    31     |    0      |     17    |
 |            |Accuracy      |     Datum     | It gives approximate values   |
 |            |User Friendly |     Datum     | It is easy to handle and to use  |
 |            |Portability   |     Datum     | It is portable with Spare Units|
-|            |Cost of Standard Parts|     Datum     | It costs around Rs.2700       |
-
+|            |Cost |     Datum     | It costs around Rs.2700       |
+|            |use of standard parts |  datum   | use of motors,digital protractor |
        
    
  
@@ -168,8 +168,8 @@ Total              |     13    |    31     |    0      |     17    |
 |            |Accuracy      |       +       |  The Device displays accurate display  |
 |            |User Friendly |       -       |  Device is not user friendly because it requires adjustments which are complicated|
 |            |Portability   |       ++      |  It is an easy portable device   |
-|            |Cost of Standard Parts         |       -       |    It's cost will be around Rs. 3500-4000  |
-
+|            |Cost        |       -       |    It's cost will be around Rs. 3500-4000  |
+|            |use of standard parts |  ++   | use of sensors,laser,buttons etc  |
 ## selected concept:
 ![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/WhatsApp%20Image%202020-02-02%20at%2021.26.16.jpeg](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/WhatsApp%20Image%202020-02-02%20at%2021.26.16.jpeg)
 
