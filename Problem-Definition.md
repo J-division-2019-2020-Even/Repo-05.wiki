@@ -1,4 +1,6 @@
 # Problem Definition
+## Need Statement
+In a theme park the eligibility criteria to take a ride is based on the height of individual. Therefore the owner wishes to have height finding machine. 
 
 ## Question and answers
 
