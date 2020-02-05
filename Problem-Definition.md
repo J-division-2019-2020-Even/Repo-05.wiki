@@ -67,9 +67,7 @@ Range                                          |it should measure height upto 30
 3)wireless transfer of data
 4)battery power backup
 5) display results
-6) display in different units 
-
-https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/fnct_tree.docx
+6) display in different 
 
 2.2 Function tree
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/SAVE_20200204_173035%20(1).jpg)
@@ -89,12 +87,8 @@ Measuring Angle |![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQuX
 
 
 
-## Concept Selection
+## Concept Selection 
 
-![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/WhatsApp%20Image%202020-02-04%20at%2008.50.03.jpeg](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/WhatsApp%20Image%202020-02-04%20at%2008.50.03.jpeg)
-
-
-![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/WhatsApp%20Image%202020-02-04%20at%2008.50.03%20(1).jpeg](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/WhatsApp%20Image%202020-02-04%20at%2008.50.03%20(1).jpeg)
 
 ![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/WhatsApp%20Image%202020-02-02%20at%2021.26.16.jpeg](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/WhatsApp%20Image%202020-02-02%20at%2021.26.16.jpeg)
 
