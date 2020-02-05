@@ -39,7 +39,8 @@ Range                                          |it should measure height upto 30
 6.Machine should be accurate  
 7.Machine should be equiped with standard parts.
 
--### Problem definition version 1.1:
+### Problem definition version 1.1:
+
 Design a semi-automatic height measuring device using standard parts,it should able to give accurate results,and also it should be portable,light weight as well as user friendly. 
 
 
@@ -75,10 +76,12 @@ Design a semi-automatic height measuring device using standard parts,it should a
 5. display results
 6. display in different units
 
-2.2 Function tree
+## 2.2 Function tree
+
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/SAVE_20200204_173035%20(1).jpg)
  
-2.3 Function Clustering
+## 2.3 Function Clustering
+
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/SAVE_20200204_173043.jpg) 
 ## Morphological Chart
 Functions  |  Mean 1  |  Mean 2  |  Mean 3  |  Mean 4  |
