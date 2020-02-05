@@ -73,7 +73,7 @@ Design a semi-automatic height measuring device using standard parts,it should a
 3. wireless transfer of data
 4. battery power backup
 5. display results
-6. display in different 
+6. display in different units
 
 2.2 Function tree
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/SAVE_20200204_173035%20(1).jpg)
