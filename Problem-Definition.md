@@ -189,6 +189,9 @@ Total              |     13    |    31     |    0      |     17    |
 |            |Cost        |       -       |    It's cost will be around Rs. 3500-4000  |
 |            |use of standard parts |  ++   | use of sensors,laser,buttons etc  |
 ## selected concept:
+
+### Concept 2:
+
 ![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/WhatsApp%20Image%202020-02-02%20at%2021.26.16.jpeg](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/WhatsApp%20Image%202020-02-02%20at%2021.26.16.jpeg)
 
                      
