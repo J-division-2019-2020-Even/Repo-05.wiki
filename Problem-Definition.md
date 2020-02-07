@@ -72,6 +72,8 @@ Design a semi-automatic height measuring device using standard parts,it should a
 
 5. Detect the end point(obstacle)
 
+Prablem defination version 1.3
+Design a semi-automatic height measuring device using standard parts,it should able to give accurate results,and also it should be portable,light weight as well as user friendly. It should not exceed weight more than 1kg and also size(30X30cm).It should also measure angle in degrees and should get access through different units.The cost to establish machine should not exceed Rs.3000 and should able to run 3 hours continuously. It should measure the height properly,it should display the result, should access to bluetooth devices.
 
 ## CONCEPT DESIGN AND PRODUCT ARCHITECTURE
 ### Establish functions 
