@@ -23,7 +23,7 @@ Questions|Answers|Objective/Function/Constrain|
 Observations from survey                       |Requirements                                     |
 -----------------------------------------------|-------------------------------------------------|
 Weight of the machine                          | it should be easy to carry & light weight       |
-cost of the machine                            | machine should be built within cost of ₹3000    |
+cost of the machine                            | machine should be built within cost of ₹4000    |
 Materials to be used                           |standard & light weight materials to be used     |
 size of the machine                            |should be small and within dimension of 30*30 Cm |
 Range                                          |it should measure height upto 30 meters          |
@@ -48,7 +48,7 @@ Design a semi-automatic height measuring device using standard parts,it should a
 
 1.Machine should be  weigh within half to one kg                                           
 3.Machine should hold a good battery back up to run upto 3 hours               
-4.Cost of the machine should be within Rs 3000              
+4.Cost of the machine should be within Rs 4000              
 5.Size of the machine should be small (30*30 cm)                      
 6.Machine should be able to measure the angle in degrees               
 7.Buttons should be there to access in different units      
@@ -56,7 +56,7 @@ Design a semi-automatic height measuring device using standard parts,it should a
 
 ### Problem definition version 1.2:
 
-Design a semi-automatic height measuring device using standard parts,it should able to give accurate results,and also it should be portable,light weight as well as user friendly. It should not exceed weight more than 1kg and also size(30X30cm).It should also measure angle in degrees and should get access through different units.The cost to establish machine should not exceed Rs.3000 and should able to run 3 hours continuously.
+Design a semi-automatic height measuring device using standard parts,it should able to give accurate results,and also it should be portable,light weight as well as user friendly. It should not exceed weight more than 1kg and also size(30X30cm).It should also measure angle in degrees and should get access through different units.The cost to establish machine should not exceed Rs.4000 and should able to run 3 hours continuously.
 
                                     
 
@@ -73,7 +73,7 @@ Design a semi-automatic height measuring device using standard parts,it should a
 5. Detect the end point(obstacle)
 
 ## Problem defination version 1.3
-Design a semi-automatic height measuring device using standard parts,it should able to give accurate results,and also it should be portable,light weight as well as user friendly. It should not exceed weight more than 1kg and also size(30X30cm).It should also measure angle in degrees and should get access through different units.The cost to establish machine should not exceed Rs.3000 and should able to run 3 hours continuously. It should measure the height properly,it should display the result, should access to bluetooth devices.
+Design a semi-automatic height measuring device using standard parts,it should able to give accurate results,and also it should be portable,light weight as well as user friendly. It should not exceed weight more than 1kg and also size(30X30cm).It should also measure angle in degrees and should get access through different units.The cost to establish machine should not exceed Rs.4000 and should able to run 3 hours continuously. It should measure the height properly,it should display the result, should access to bluetooth devices.
 
 ## CONCEPT DESIGN AND PRODUCT ARCHITECTURE
 ### Establish functions 
