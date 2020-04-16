@@ -35,28 +35,27 @@
 |**Spatial interaction** | degree of freedom:           | degree of freedom:              |
 
 ##
-![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0019.jpg]
-(https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0019.jpg)
-![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0020.jpg]
-(https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0020.jpg)
-![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0021.jpg]
-(https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0021.jpg)
-![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0022.jpg]
-(https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0022.jpg)
-![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0023.jpg]
-(https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0023.jpg)
-![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0024.jpg]
-(https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0024.jpg)
-![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0025.jpg]
-(https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0025.jpg)
-![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0026.jpg]
-(https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0026.jpg)
-![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0027.jpg]
-(https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0027.jpg)
-![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0028.jpg]
-(https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0028.jpg)
-![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0029.jpg]
-(https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0029.jpg)
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0019.jpg)
+##
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0020.jpg)
+##
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0021.jpg)
+##
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0022.jpg)
+##
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0023.jpg)
+##
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0024.jpg)
+##
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0025.jpg)
+##
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0026.jpg)
+##
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0027.jpg)
+##
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0028.jpg)
+##
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0029.jpg)
 
 
 
