@@ -130,21 +130,21 @@ Total              |     13    |    31     |    0      |     17    |
 |    LDR Sensor      | to sense the light at the top where we want to the height to be calculated                     |
 |  digital display   | it will display the height, length and angle that we have calculated                           |
 
-##Interface Function Specification
+## Interface Function Specification
 | Mobility               |   Movement of servo motor    |   Sensor                        |
 |------------------------|------------------------------|---------------------------------|
 |**Material interaction**|                              |                                 |
 |**Data interaction**    |                              |                                 |
 |**Spatial interaction** | degree of freedom:           | degree of freedom:              |
 
-##Interface Function Specification 
+## Interface Function Specification 
 |Movement of servo motor |           Mobility           |           Sensor                |
 |------------------------|------------------------------|---------------------------------|
 |**Material interaction**|                              |                                 |
 |**Data interaction**    |                              |                                 |
 |**Spatial interaction** | degree of freedom:           | degree of freedom:              |
 
-##Interface Function Specification
+## Interface Function Specification
 |        Sensor          |   movement of servo motor    |          Mobility               |
 |------------------------|------------------------------|---------------------------------|
 |**Material interaction**|                              |                                 |
