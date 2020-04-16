@@ -150,3 +150,4 @@ Total              |     13    |    31     |    0      |     17    |
 |**Material interaction**|                              |                                 |
 |**Data interaction**    |                              |                                 |
 |**Spatial interaction** | degree of freedom:           | degree of freedom:              |
+
