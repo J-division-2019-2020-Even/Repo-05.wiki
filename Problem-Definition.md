@@ -196,14 +196,16 @@ Total              |     13    |    31     |    0      |     17    |
 
 ![https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/WhatsApp%20Image%202020-02-02%20at%2021.26.16.jpeg](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/WhatsApp%20Image%202020-02-02%20at%2021.26.16.jpeg)
 
-## Function specification
-|   Components      |  Functions                                                                                     |
-|-------------------|------------------------------------------------------------------------------------------------|
-|    4-Wheels       | holds up the load so the moving force for that object is easier and used to move the instrument| 
-|   2-DC-Motors     | connecting it by the 2 wheels which then helps in the movement of the instrument               |
-|   Servo Motor     | helps to lift the arc of the digital protractor                                                |
-|     Encoder       | helps to calculate the distance travelled by the instrument                                    |
-|      Laser        | helps to point the mark till where we want to calculate the height                             |
-|    LDR Sensor     | to sense the light at the top where we want to the height to be calculated                     |
-| digital display   | it will display the height, length and angle that we have calculated                           |
+## Function Specification
+|   Components       |  Functions                                                                                     |
+|--------------------|------------------------------------------------------------------------------------------------|
+|    4-Wheels        | holds up the load so the moving force for that object is easier and used to move the instrument| 
+|   2-DC-Motors      | connecting it by the 2 wheels which then helps in the movement of the instrument               |
+|   Servo Motor      | helps to lift the arc of the digital protractor                                                |
+|     Encoder        | helps to calculate the distance travelled by the instrument                                    |
+|      Laser         | helps to point the mark till where we want to calculate the height                             |
+|    LDR Sensor      | to sense the light at the top where we want to the height to be calculated                     |
+|  digital display   | it will display the height, length and angle that we have calculated                           |
+
+
   
