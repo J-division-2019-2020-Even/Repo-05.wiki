@@ -2,6 +2,38 @@
 
 ###  c.Flowchart
 
+## Function Specification
+|   Components       |  Functions                                                                                     |
+|--------------------|------------------------------------------------------------------------------------------------|
+|    4-Wheels        | holds up the load so the moving force for that object is easier and used to move the instrument| 
+|   2-DC-Motors      | connecting it by the 2 wheels which then helps in the movement of the instrument               |
+|   Servo Motor      | helps to lift the arc of the digital protractor                                                |
+|     Encoder        | helps to calculate the distance travelled by the instrument                                    |
+|      Laser         | helps to point the mark till where we want to calculate the height                             |
+|    LDR Sensor      | to sense the light at the top where we want to the height to be calculated                     |
+|  digital display   | it will display the height, length and angle that we have calculated                           |
+
+## Interface Function Specification
+| Mobility               |   Movement of servo motor    |   Sensor                        |
+|------------------------|------------------------------|---------------------------------|
+|**Material interaction**|                              |                                 |
+|**Data interaction**    |                              |                                 |
+|**Spatial interaction** | degree of freedom:           | degree of freedom:              |
+
+## Interface Function Specification 
+|Movement of servo motor |           Mobility           |           Sensor                |
+|------------------------|------------------------------|---------------------------------|
+|**Material interaction**|                              |                                 |
+|**Data interaction**    |                              |                                 |
+|**Spatial interaction** | degree of freedom:           | degree of freedom:              |
+
+## Interface Function Specification
+|        Sensor          |   movement of servo motor    |          Mobility               |
+|------------------------|------------------------------|---------------------------------|
+|**Material interaction**|                              |                                 |
+|**Data interaction**    |                              |                                 |
+|**Spatial interaction** | degree of freedom:           | degree of freedom:              |
+
 
 
 
