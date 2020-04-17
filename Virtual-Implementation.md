@@ -2,7 +2,7 @@
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/commit/f54701ec1903dec7f8727bbdb8155913d489edef)
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/commit/f54701ec1903dec7f8727bbdb8155913d489edef)
 
-## a. Images of 3-D Diagram
+## a. Images of 3-D Modelling
 
 
 ##
@@ -29,6 +29,18 @@
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0029.jpg)
 
 
+## b.Circuit diagram
+### Angle measuring 
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/angle%20measuring.jpg)
+### Connectivity
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/connectivity.png.jpg)
+### Display
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/display.jpg)
+### Length
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/length.jpg)
+### Complete Circuit
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/final_one.jpg)
+
 
 ##  c.Flowchart
 ### Horizontal Distance
@@ -40,17 +52,8 @@
 ### Complete Flowchart
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/Screenshot%20(12).png)
 
-## d.Circuit diagram
-### Angle measuring 
-![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/angle%20measuring.jpg)
-### Connectivity
-![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/connectivity.png.jpg)
-### Display
-![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/display.jpg)
-### Length
-![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/length.jpg)
-### Complete Circuit
-![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/final_one.jpg)
+## d.Bill of Materials
+
 
 ## 5.Function Specification
 |   Components       |  Functions                                                                                     |
