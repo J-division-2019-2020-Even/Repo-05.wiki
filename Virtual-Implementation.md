@@ -50,8 +50,12 @@
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/Screenshot%20(12).png)
 
 ## D.Bill of Material
-|Si.|
-no     |
+|Si.no|Part name|Material with which the part is made up of|Quantity required|Fabrification process if needed|
+|-----|---------|------------------------------------------|-----------------|-------------------------------|
+|1    |Base |Acrylic sheet|Tough,high tensile strength| 1  |laser cutting,drillig|
+|2 |C channel|aluminium sheet|tough,high tensile strength|2 |cutting,drilling|
+|3|measuring scale|acrylic sheet|tough,high tensile strength|2|laser cutting|
+|4|LDR sensor|-----|-------------|1|------|
  
 
 
