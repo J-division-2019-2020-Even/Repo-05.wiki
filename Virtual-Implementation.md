@@ -17,11 +17,11 @@
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0023.jpg)
 ### DC motor
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0024.jpg)
-###
+### Assembly 1
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0025.jpg)
-###
+### Assembly 2
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0026.jpg)
-###
+### Assembly 3
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0027.jpg)
 ### Encoder
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0028.jpg)
