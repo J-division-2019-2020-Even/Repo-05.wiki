@@ -2,7 +2,8 @@
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/commit/f54701ec1903dec7f8727bbdb8155913d489edef)
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/commit/f54701ec1903dec7f8727bbdb8155913d489edef)
 
-###  c.Flowchart
+##  c.Flowchart
+### Horizontal Length
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/Screenshot%20(9).png)
 
 ## d.Circuit diagram
