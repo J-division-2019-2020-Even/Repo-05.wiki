@@ -59,7 +59,7 @@
 
 
 ## 5.Function Specification
-|   Components       |  Functions                                                                                     |
+|     Functions      |                                  Specification                                                 |
 |--------------------|------------------------------------------------------------------------------------------------|
 |    4-Wheels        | holds up the load so the moving force for that object is easier and used to move the instrument| 
 |   2-DC-Motors      | connecting it by the 2 wheels which then helps in the movement of the instrument               |
