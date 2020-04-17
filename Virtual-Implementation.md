@@ -100,25 +100,25 @@
 |  digital display   | it will display the height, length and angle that we have calculated                           |
 
 ## 6.Interface Function Specification
-| Mobility               |   Movement of servo motor    |   Sensor                        |
-|------------------------|------------------------------|---------------------------------|
-|**Material interaction**|                              |                                 |
-|**Data interaction**    |                              |                                 |
-|**Spatial interaction** | degree of freedom:           | degree of freedom:              |
+| Mobility               |   Movement of servo motor                  |   Sensor                        |
+|------------------------|--------------------------------------------|---------------------------------|
+|**Material interaction**| one scale is constant and the other rotates|             -                   |
+|**Data interaction**    |                   -                        |  sense the light                |
+|**Spatial interaction** | degree of freedom:   1                     | degree of freedom: 0            |
 
 ## Interface Function Specification 
-|Movement of servo motor |           Mobility           |           Sensor                |
-|------------------------|------------------------------|---------------------------------|
-|**Material interaction**|                              |                                 |
-|**Data interaction**    |                              |                                 |
-|**Spatial interaction** | degree of freedom:           | degree of freedom:              |
+|Movement of servo motor |           Mobility                   |           Sensor                |
+|------------------------|--------------------------------------|---------------------------------|
+|**Material interaction**|  moves when DC motor starts rotating |             -                   |
+|**Data interaction**    |        controlled by RC              |             -                   |
+|**Spatial interaction** | degree of freedom:1                  | degree of freedom:  0           |
 
 ## Interface Function Specification
-|        Sensor          |   movement of servo motor    |          Mobility               |
-|------------------------|------------------------------|---------------------------------|
-|**Material interaction**|                              |                                 |
-|**Data interaction**    |                              |                                 |
-|**Spatial interaction** | degree of freedom:           | degree of freedom:              |
+|        Sensor          |       Movement of servo motor          |                     Mobility                        |
+|------------------------|----------------------------------------|-----------------------------------------------------|
+|**Material interaction**| one scale is constant the other rotates| moment based on DC motor along with encoder         |
+|**Data interaction**    |          sense the light               |the encoder calculates the distance based on rotation|
+|**Spatial interaction** | degree of freedom: 1                   | degree of freedom:   0                              |
 
 ##  CODE FOR THE MODEL
 
