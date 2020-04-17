@@ -2,9 +2,7 @@
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/commit/f54701ec1903dec7f8727bbdb8155913d489edef)
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/commit/f54701ec1903dec7f8727bbdb8155913d489edef)
 
-## a. Images of 3-D Modelling
-
-
+## A.3-D Modelling
 ### Servo motor
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0019.jpg)
 ### 
@@ -29,7 +27,7 @@
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0029.jpg)
 
 
-## b.Circuit diagram
+## B.Circuit diagram
 ### Angle measuring 
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/angle%20measuring.jpg)
 ### Connectivity
@@ -41,8 +39,7 @@
 ### Complete Circuit
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/final_one.jpg)
 
-
-##  c.Flowchart
+## C.Flowchart
 ### Horizontal Distance
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/Screenshot%20(9).png)
 ### Measuring Angle
@@ -52,10 +49,18 @@
 ### Complete Flowchart
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/Screenshot%20(12).png)
 
-## d.Bill of Materials
+## D.Bill of Materials
 
-## Battery sizing and Motor sizing
+## E.Battery sizing and Motor sizing
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/battery%20motor.jpg)
+
+## 3-D Models(In .iam and .ipt format)
+### Assembly
+[https://github.com/J-division-2019-2020-Even/Repo-05/commit/e64430e60aa64be4036d288a37efb86a1452c023](https://github.com/J-division-2019-2020-Even/Repo-05/commit/e64430e60aa64be4036d288a37efb86a1452c023)
+### Digital protractor(attached with servo)
+[https://github.com/J-division-2019-2020-Even/Repo-05/commit/b10e4605297f7f1669562238ce932d19fb7dec8c](https://github.com/J-division-2019-2020-Even/Repo-05/commit/b10e4605297f7f1669562238ce932d19fb7dec8c)
+### 
+
 
 
 ## 5.Function Specification
@@ -89,64 +94,6 @@
 |**Material interaction**|                              |                                 |
 |**Data interaction**    |                              |                                 |
 |**Spatial interaction** | degree of freedom:           | degree of freedom:              |
-
-
-3-D Models(In .iam and .ipt format)
-### Assembly
-[https://github.com/J-division-2019-2020-Even/Repo-05/commit/e64430e60aa64be4036d288a37efb86a1452c023](https://github.com/J-division-2019-2020-Even/Repo-05/commit/e64430e60aa64be4036d288a37efb86a1452c023)
-### Digital protractor(attached with servo)
-[https://github.com/J-division-2019-2020-Even/Repo-05/commit/b10e4605297f7f1669562238ce932d19fb7dec8c](https://github.com/J-division-2019-2020-Even/Repo-05/commit/b10e4605297f7f1669562238ce932d19fb7dec8c)
-### 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 # CODE FOR THE MODEL
 const int encoderpinA =2;                                                                        
