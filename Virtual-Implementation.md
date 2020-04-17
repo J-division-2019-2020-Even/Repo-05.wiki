@@ -5,7 +5,7 @@
 ## A.3-D Modelling
 ### Servo motor
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0019.jpg)
-### 
+### DC motor
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0020.jpg)
 ### Display
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0021.jpg)
@@ -13,7 +13,7 @@
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0022.jpg)
 ### Arcrylic sheet
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0023.jpg)
-### DC motor
+### Encoder
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0024.jpg)
 ### Assembly 1
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0025.jpg)
@@ -21,7 +21,7 @@
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0026.jpg)
 ### Assembly 3
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0027.jpg)
-### Encoder
+### Encoder Wheel
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0028.jpg)
 ### Buzzer
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0029.jpg)
