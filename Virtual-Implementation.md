@@ -57,10 +57,10 @@
 |3|Measuring scale|acrylic sheet|tough,high tensile strength(250x100mm)|2|laser cutting|
 |4|LDR sensor|-|-|1|-|
 |5|DC motor|-|12V, 60rpm|2|-|
-|6|Servo motor|-|-|2|-|
+|6|Servo motor|-|-|1|-|
 |7|LCD display|-|-|1|-|
 |8|Wheel|-|-|4|-|
-|9|Encoder|-|-|1|-|
+|9|Rotary Encoder|-|-|1|-|
  
 
 
