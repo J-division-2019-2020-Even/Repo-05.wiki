@@ -11,7 +11,7 @@
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0021.jpg)
 ### Digital protector
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0022.jpg)
-### Arcrylic sheet
+### Acrylic sheet
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0023.jpg)
 ### Encoder
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0024.jpg)
@@ -72,7 +72,15 @@
 [https://github.com/J-division-2019-2020-Even/Repo-05/commit/e64430e60aa64be4036d288a37efb86a1452c023](https://github.com/J-division-2019-2020-Even/Repo-05/commit/e64430e60aa64be4036d288a37efb86a1452c023)
 ### Digital protractor(attached with servo)
 [https://github.com/J-division-2019-2020-Even/Repo-05/commit/b10e4605297f7f1669562238ce932d19fb7dec8c](https://github.com/J-division-2019-2020-Even/Repo-05/commit/b10e4605297f7f1669562238ce932d19fb7dec8c)
-### 
+### DC Motor
+
+### Servo Motor
+
+### Encoder 
+
+### Encoder wheel
+
+### Display
 
 
 
@@ -108,8 +116,8 @@
 |**Data interaction**    |                              |                                 |
 |**Spatial interaction** | degree of freedom:           | degree of freedom:              |
 
-# CODE FOR THE MODEL
-# CODE FOR THE MODEL
+##  CODE FOR THE MODEL
+
 #include <Servo.h>             //Servo library                                        
  
 Servo servo_test;        //initialize a servo object for the connected servo                                     
