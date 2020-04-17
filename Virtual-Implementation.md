@@ -52,9 +52,9 @@
 ## D.Bill of Material
 |Si.no|Part name|Material with which the part is made up of|Specifications of the part|Quantity required|Fabrification process if needed|  
 |-----|---------|------------------------------------------|---------------------------|----------------|----------------------------------|
-|1    |Base |Acrylic sheet|Tough,high tensile strength| 1  |laser cutting,drillig|
-|2 |C channel|aluminium sheet|tough,high tensile strength|2 |cutting,drilling|
-|3|Measuring scale|acrylic sheet|tough,high tensile strength|2|laser cutting|
+|1    |Base |Acrylic sheet|Tough,high tensile strength(298x100mm)| 1  |laser cutting,drillig|
+|2 |C channel|aluminium sheet|tough,high tensile strength(298x100mm)|2 |cutting,drilling|
+|3|Measuring scale|acrylic sheet|tough,high tensile strength(250x100mm)|2|laser cutting|
 |4|LDR sensor|-|-|1|-|
 |5|DC motor|-|12V, 60rpm|2|-|
 |6|Servo motor|-|-|2|-|
