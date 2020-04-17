@@ -23,9 +23,9 @@
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0026.jpg)
 ###
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0027.jpg)
-###
+### Encoder
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0028.jpg)
-###
+### Buzzer
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/IMG-20200416-WA0029.jpg)
 
 
