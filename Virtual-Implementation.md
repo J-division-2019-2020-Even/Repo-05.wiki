@@ -65,7 +65,9 @@
 3-D Models(In .iam and .ipt format)
 ### Assembly
 [https://github.com/J-division-2019-2020-Even/Repo-05/commit/e64430e60aa64be4036d288a37efb86a1452c023](https://github.com/J-division-2019-2020-Even/Repo-05/commit/e64430e60aa64be4036d288a37efb86a1452c023)
-
+### Digital protractor(attached with servo)
+[https://github.com/J-division-2019-2020-Even/Repo-05/commit/b10e4605297f7f1669562238ce932d19fb7dec8c](https://github.com/J-division-2019-2020-Even/Repo-05/commit/b10e4605297f7f1669562238ce932d19fb7dec8c)
+### 
 
 
 
