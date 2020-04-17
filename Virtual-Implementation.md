@@ -24,7 +24,7 @@
 ### Complete Circuit
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/final_one.jpg)
 
-## Function Specification
+## 5.Function Specification
 |   Components       |  Functions                                                                                     |
 |--------------------|------------------------------------------------------------------------------------------------|
 |    4-Wheels        | holds up the load so the moving force for that object is easier and used to move the instrument| 
@@ -35,7 +35,7 @@
 |    LDR Sensor      | to sense the light at the top where we want to the height to be calculated                     |
 |  digital display   | it will display the height, length and angle that we have calculated                           |
 
-## Interface Function Specification
+## 6.Interface Function Specification
 | Mobility               |   Movement of servo motor    |   Sensor                        |
 |------------------------|------------------------------|---------------------------------|
 |**Material interaction**|                              |                                 |
