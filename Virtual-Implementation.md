@@ -83,7 +83,8 @@
 
 ### Display
 [https://github.com/J-division-2019-2020-Even/Repo-05/commit/9d57b13ab09d87bcce6e1f91e270e70e78191c8c](https://github.com/J-division-2019-2020-Even/Repo-05/commit/9d57b13ab09d87bcce6e1f91e270e70e78191c8c)
-
+### Acryile sheet
+[https://github.com/J-division-2019-2020-Even/Repo-05/commit/0319c2251877fe848cabee96233aec840ef9cd30](https://github.com/J-division-2019-2020-Even/Repo-05/commit/0319c2251877fe848cabee96233aec840ef9cd30)
 
 ## 5.Function Specification
 |     Functions      |                                  Specification                                                 |
