@@ -50,8 +50,10 @@
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/Screenshot%20(12).png)
 
 ## D.Bill of Materials
-|si|Part name|
- |no.|
+|si.no|Part name|Material with which the part is made up of|Specifications of the part|Quantity required|Fabrication Process if needed|
+|-----|---------|------------------------------------------|-----------------|-----------------------------|
+|  1  |base     |acrylic sheet                             |
+ 
 
 
 ## E.Battery sizing and Motor sizing
