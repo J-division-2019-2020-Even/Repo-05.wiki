@@ -54,6 +54,9 @@
 
 ## d.Bill of Materials
 
+## Battery sizing and Motor sizing
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/battery%20motor.jpg)
+
 
 ## 5.Function Specification
 |   Components       |  Functions                                                                                     |
