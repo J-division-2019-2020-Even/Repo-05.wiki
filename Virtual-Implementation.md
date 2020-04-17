@@ -80,11 +80,13 @@
 ### Encoder 
 [https://github.com/J-division-2019-2020-Even/Repo-05/commit/477d313c83c668668c1569da751da1fab0505827](https://github.com/J-division-2019-2020-Even/Repo-05/commit/477d313c83c668668c1569da751da1fab0505827)
 ### Encoder wheel
-
+[https://github.com/J-division-2019-2020-Even/Repo-05/commit/cbd8d457efd597a1355059b2eb01072fe3977de9](https://github.com/J-division-2019-2020-Even/Repo-05/commit/cbd8d457efd597a1355059b2eb01072fe3977de9)
 ### Display
 [https://github.com/J-division-2019-2020-Even/Repo-05/commit/9d57b13ab09d87bcce6e1f91e270e70e78191c8c](https://github.com/J-division-2019-2020-Even/Repo-05/commit/9d57b13ab09d87bcce6e1f91e270e70e78191c8c)
 ### Acryile sheet
 [https://github.com/J-division-2019-2020-Even/Repo-05/commit/0319c2251877fe848cabee96233aec840ef9cd30](https://github.com/J-division-2019-2020-Even/Repo-05/commit/0319c2251877fe848cabee96233aec840ef9cd30)
+### Buzzer
+
 
 ## 5.Function Specification
 |     Functions      |                                  Specification                                                 |
