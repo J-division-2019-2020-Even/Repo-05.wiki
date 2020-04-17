@@ -50,6 +50,9 @@
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/Screenshot%20(12).png)
 
 ## D.Bill of Materials
+|si|Part name|
+ |no.|
+
 
 ## E.Battery sizing and Motor sizing
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/battery%20motor.jpg)
