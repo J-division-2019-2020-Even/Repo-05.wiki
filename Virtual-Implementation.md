@@ -73,6 +73,7 @@
 ### Digital protractor(attached with servo)
 [https://github.com/J-division-2019-2020-Even/Repo-05/commit/b10e4605297f7f1669562238ce932d19fb7dec8c](https://github.com/J-division-2019-2020-Even/Repo-05/commit/b10e4605297f7f1669562238ce932d19fb7dec8c)
 ### DC Motor
+[https://github.com/J-division-2019-2020-Even/Repo-05/commit/9f4c6076c88a4b306232d715462ef57f5b6f3251](https://github.com/J-division-2019-2020-Even/Repo-05/commit/9f4c6076c88a4b306232d715462ef57f5b6f3251)
 
 ### Servo Motor
 
