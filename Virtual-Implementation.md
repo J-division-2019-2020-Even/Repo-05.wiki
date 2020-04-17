@@ -78,7 +78,7 @@
 ### Servo Motor
 
 ### Encoder 
-
+[https://github.com/J-division-2019-2020-Even/Repo-05/commit/477d313c83c668668c1569da751da1fab0505827](https://github.com/J-division-2019-2020-Even/Repo-05/commit/477d313c83c668668c1569da751da1fab0505827)
 ### Encoder wheel
 
 ### Display
