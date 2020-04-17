@@ -54,8 +54,13 @@
 |-----|---------|------------------------------------------|-----------------|-------------------------------|
 |1    |Base |Acrylic sheet|Tough,high tensile strength| 1  |laser cutting,drillig|
 |2 |C channel|aluminium sheet|tough,high tensile strength|2 |cutting,drilling|
-|3|measuring scale|acrylic sheet|tough,high tensile strength|2|laser cutting|
-|4|LDR sensor|-----|-------------|1|------|
+|3|Measuring scale|acrylic sheet|tough,high tensile strength|2|laser cutting|
+|4|LDR sensor|-|-|1|-|
+|5|DC motor|-|12V, 60rpm|2|-|
+|6|Servo motor|-|-|2|-|
+|7|LCD display|-|-|1|-|
+|8|Wheel|-|-|4|-|
+|9|Encoder|-|-|1|-|
  
 
 
