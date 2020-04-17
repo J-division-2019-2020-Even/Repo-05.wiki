@@ -7,7 +7,10 @@
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/Screenshot%20(9).png)
 ### Measuring Angle
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/Screenshot%20(10).png)
-### 
+### Display Unit
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/Screenshot%20(11).png)
+### Complete Flowchart
+![]()
 
 ## d.Circuit diagram
 ### Angle measuring 
