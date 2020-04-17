@@ -10,7 +10,7 @@
 ### Display Unit
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/Screenshot%20(11).png)
 ### Complete Flowchart
-![]()
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/Screenshot%20(12).png)
 
 ## d.Circuit diagram
 ### Angle measuring 
