@@ -50,7 +50,7 @@
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/Screenshot%20(12).png)
 
 ## D.Bill of Materials
-|si.no|Part name|Material with which the part is made up of|Specifications of the part|Quantity required|Fabrication Process if needed|
+|si |Part name|Material with which the part is made up of|Specifications of the part|Quantity required|Fabrication Process |n0.|if needed|
 |-----|---------|------------------------------------------|-----------------|-----------------------------|
 |  1  |base     |acrylic sheet                             |
  
