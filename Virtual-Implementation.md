@@ -5,6 +5,9 @@
 ##  c.Flowchart
 ### Horizontal Distance
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/Screenshot%20(9).png)
+### Measuring Angle
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/Screenshot%20(10).png)
+### 
 
 ## d.Circuit diagram
 ### Angle measuring 
@@ -17,9 +20,6 @@
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/length.jpg)
 ### Complete Circuit
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/final_one.jpg)
-
-## Motor sizing and Battery sizing
-![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/battery%20motor.jpg)
 
 ## Function Specification
 |   Components       |  Functions                                                                                     |
