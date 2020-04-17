@@ -109,72 +109,73 @@
 |**Spatial interaction** | degree of freedom:           | degree of freedom:              |
 
 # CODE FOR THE MODEL
-const int encoderpinA =2;                                                                        
-const int encoderpinB =3;                                                      
-const int  PPR =12;                                  
-const int gearRatio =64;                                    
-const int decodeNumber =4;                                                
-#include<Servo.h>                                 
-#include<LiquidCrystal.h>                                
-const int rs=13,en=11,d5=5,d4=4,d6=6,d7=7;                      
-int angle=0;                                                  
-int sensorPin=A0;                                      
-int sensorValue=0;                                               
-const int servo_pin=6;                                         
-Servo servo;                                      
-volatile long int currentPosition=0;                   
-double rotationalAngle =0.0;                                                   
+# CODE FOR THE MODEL
+#include <Servo.h>             //Servo library                                        
+ 
+Servo servo_test;        //initialize a servo object for the connected servo                                     
+                
+int angle = 0;                                        
 
-LiquidCrystal(lcd);                                                       
+  #include <LiquidCrystal.h>                                                                
 
-void setup() {                                     
-  // put your setup code here, to run once:                                                    
+LiquidCrystal lcd(5, 6, 7, 8, 9, 10);                                                          
 
- pinMode (encoderpinA,INPUT_PULLUP);                                                            
-  pinMode (encoderpinB,INPUT_PULLUP);                                                 
-  attachInterrupt(digitalPinToInterrupt(2),doEncoderA,CHANGE);                                             
-  attachInterrupt(digitalPinToInterrupt(3),doEncoderB,CHANGE);                                               
-  Serial.begin(9600);                                                    
-  servo.attach(servo_pin);                                                          
-  servo.write(0);                                              
-}
+int pin1 = 2;      /* Initialize pin*/                                                
+int pin2 = 3;                                                         
 
-void loop() {                                     
-  // put your main code here, to run repeatedly:                                                    
-  int SerialValue=analogRead(sensorPin);                                                  
-  Serial.println(sensorValue);                                                                  
-  delay(100);                                                         
-  rotationalAngle= (360 * currentPosition) / (PPR * decodeNumber * gearRatio);                               
+int Pos = 0;                                                                       
+int State;                                                                
+int LastState;                                                          
 
-  for(angle=0;angle<90;angle++)                                     
-  {
-    servo.attach(angle);                                        
-    delay(15);                                                             
-  }                               
+const float pi = 3.14;  /* value of pi to convert to linear distance*/                                 
 
-  lcd.print("Angle  :  ");                                                     
-  lcd.print(angle);                                                     
-                            
-}                                               
-void doEncoderA()                                                         
-{                                                         
-  if(digitalRead(encoderpinA) != digitalRead(encoderpinB))                                        
-  {                       
-    currentPosition++;                                     
-  }                                 
-  else                                  
-  {                           
-    currentPosition--;                           
-  }                                                                
-}                                                             
-void doEncoderB()                                                  
-{                                                                     
-  if(digitalRead(encoderpinA) == digitalRead(encoderpinB))                                
-  {                          
-    currentPosition++;                              
-  }                              
-  else                           
-  {                    
-    currentPosition--;                        
-  }                              
-}                                    
+const float R = 3.25;                                         
+const int N = 40;                                                   
+
+float distance = 0;                                          
+ 
+void setup()                                                         
+{ 
+  servo_test.attach(9);      // attach the signal pin of servo to pin9 of arduino                          
+
+   pinMode (pin1 ,INPUT_PULLUP); // pin input                                         
+  pinMode (pin2 ,INPUT_PULLUP);                                                      
+
+  lcd.begin(16, 2);                                                      
+  lcd.print("MEASURNING WHEEL");       // display                                                
+  
+  LastState = digitalRead(pin1);                                             
+}                                                                 
+  
+void loop()                                                                             
+{                                                                                              
+  for(angle = 0; angle < 90; angle += 1)    // command to move from 0 degrees to 90 degrees                
+  {                                                                                               
+    servo_test.write(angle);                 //command to rotate the servo to the specified angle       
+    delay(15);                                                                     
+  }                                
+   State = digitalRead(pin1);                               
+   if (State != LastState)
+   {                                                                                                   
+     if (digitalRead(pin2) != State)                                                            
+     {                                                  
+       Pos ++;                                 // rotating till the position is reached                          
+     }                                                 
+     
+      else 
+      {
+       Pos --;                                                               
+     }                                                                
+   }                                                                        
+
+  distance = ((2*pi*R)/N) * Pos ;        // formula to calculate distance                                      
+
+  lcd.setCursor(0, 1);                                          
+  lcd.print( distance);                                             
+
+  lcd.setCursor(5, 1);                                             
+  lcd.print("cm  ");                     // display of distance                                 
+   
+  LastState = State;                                             
+}                                                      
+                                           
