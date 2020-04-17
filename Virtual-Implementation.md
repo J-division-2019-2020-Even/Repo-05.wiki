@@ -76,7 +76,7 @@
 [https://github.com/J-division-2019-2020-Even/Repo-05/commit/9f4c6076c88a4b306232d715462ef57f5b6f3251](https://github.com/J-division-2019-2020-Even/Repo-05/commit/9f4c6076c88a4b306232d715462ef57f5b6f3251)
 
 ### Servo Motor
-
+[https://github.com/J-division-2019-2020-Even/Repo-05/commit/477d313c83c668668c1569da751da1fab0505827](https://github.com/J-division-2019-2020-Even/Repo-05/commit/477d313c83c668668c1569da751da1fab0505827)
 ### Encoder 
 [https://github.com/J-division-2019-2020-Even/Repo-05/commit/477d313c83c668668c1569da751da1fab0505827](https://github.com/J-division-2019-2020-Even/Repo-05/commit/477d313c83c668668c1569da751da1fab0505827)
 ### Encoder wheel
