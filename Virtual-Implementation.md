@@ -4,6 +4,17 @@
 ![](https://github.com/J-division-2019-2020-Even/Repo-05/commit/f54701ec1903dec7f8727bbdb8155913d489edef)
 
 ###  c.Flowchart
+## Circuit diagram
+### Angle measuring 
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/angle%20measuring.jpg)
+### Connectivity
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/connectivity.png.jpg)
+### Display
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/display.jpg)
+### Length
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/length.jpg)
+### Complete Circuit
+![](https://github.com/J-division-2019-2020-Even/Repo-05/blob/master/final_one.jpg)
 
 ## Function Specification
 |   Components       |  Functions                                                                                     |
